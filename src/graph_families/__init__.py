@@ -8,7 +8,7 @@ from .hamming import hamming_graph
 from .exporter import networkx_to_strict_graphbase, export_to_dimacs
 from .to_sgb import write_sgb
 
-__all__ [
+__all__  = [
     'square_graph',
     'square_diff_graph',
     'knight_graph',
